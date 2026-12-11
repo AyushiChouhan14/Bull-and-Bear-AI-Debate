@@ -1,0 +1,21 @@
+ticker,filing_date,verdict,confidence,forward_return_90d,hit,error
+AAPL,2026-11-03,bull,0.7,,,
+MSFT,2026-07-29,bull,0.7,0.3630620662347115,1.0,
+GOOGL,2026-02-05,bull,0.6,0.202476125810914,1.0,
+AMZN,2026-02-06,bull,0.78,0.2893210535586961,1.0,
+META,2026-01-29,bull,0.7,-0.092938076700253,0.0,
+NVDA,2026-02-25,bull,0.78,0.09875053031921932,1.0,
+JPM,2026-02-13,bull,0.7,-0.003652729783252706,0.0,
+JNJ,,,,,,groq request failed.
+XOM,,,,,,No 10-K filings were found for XOM.
+UNH,,,,,,groq request failed.
+V,,,,,,groq request failed.
+PG,,,,,,groq request failed.
+HD,,,,,,groq request failed.
+MA,,,,,,groq request failed.
+COST,,,,,,groq request failed.
+AVGO,,,,,,groq request failed.
+PEP,,,,,,groq request failed.
+KO,,,,,,groq request failed.
+CSCO,,,,,,groq request failed.
+WMT,,,,,,groq request failed.

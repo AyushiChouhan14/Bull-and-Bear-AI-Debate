@@ -1,0 +1,37 @@
+# Small sample of the Loughran-McDonald master dictionary for offline scoring.
+# This is not the full list. Download the complete file from:
+# https://sraf.nd.edu/loughranmcdonald-master-dictionary/
+# A word may belong to more than one category, matching the master file flags.
+word,positive,negative,uncertainty,litigious
+profitable,1,0,0,0
+gain,1,0,0,0
+strong,1,0,0,0
+success,1,0,0,0
+benefit,1,0,0,0
+improve,1,0,0,0
+opportunity,1,0,0,0
+favorable,1,0,0,0
+adverse,0,1,0,0
+loss,0,1,0,0
+decline,0,1,0,0
+impairment,0,1,0,0
+default,0,1,0,0
+weak,0,1,0,0
+failure,0,1,0,0
+discontinued,0,1,0,0
+litigation,0,1,0,1
+uncertain,0,0,1,0
+uncertainty,0,0,1,0
+risk,0,0,1,0
+may,0,0,1,0
+could,0,0,1,0
+might,0,0,1,0
+possible,0,0,1,0
+contingent,0,0,1,0
+lawsuit,0,0,0,1
+plaintiff,0,0,0,1
+court,0,0,0,1
+defendant,0,0,0,1
+settlement,0,0,0,1
+claims,0,0,0,1
+attorney,0,0,0,1

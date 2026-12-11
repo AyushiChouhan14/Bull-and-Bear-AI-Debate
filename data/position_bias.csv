@@ -1,0 +1,21 @@
+ticker,winner_when_bull_is_a,winner_when_bear_is_a,agrees,error
+AAPL,,,,groq request failed.
+MSFT,,,,groq request failed.
+GOOGL,,,,groq request failed.
+AMZN,,,,groq request failed.
+META,,,,groq request failed.
+NVDA,,,,groq request failed.
+JPM,,,,groq request failed.
+JNJ,,,,groq request failed.
+XOM,,,,No 10-K filings were found for XOM.
+UNH,,,,groq request failed.
+V,,,,groq request failed.
+PG,,,,groq request failed.
+HD,,,,groq request failed.
+MA,,,,groq request failed.
+COST,,,,groq request failed.
+AVGO,,,,groq request failed.
+PEP,,,,groq request failed.
+KO,,,,groq request failed.
+CSCO,,,,groq request failed.
+WMT,,,,groq request failed.
